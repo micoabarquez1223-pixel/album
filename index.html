@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Portrait Gallery</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #000;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+}
+
+.page {
+    position: absolute;
+    inset: 0;
+    width: 100vw;
+    height: 100vh;
+    padding: 20px;
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateX(60px) scale(0.98);
+
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s ease,
+        visibility 0.8s ease;
+}
+
+.page.active {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(0) scale(1);
+}
+
+.page.prev-exit {
+    transform: translateX(-60px) scale(0.98);
+}
+
+.controls {
+    position: fixed;
+    bottom: 25px;
+    left: 0;
+    width: 100%;
+    padding: 0 25px;
+    display: flex;
+    justify-content: space-between;
+    z-index: 20;
+}
+
+.portrait {
+    margin: 0;
+    width: 100%;
+    height: 100%;
+    font-size: 12px;
+    line-height: 8px;
+    text-align: justify;
+
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    overflow: hidden;
+}
+
+.p1 { background-image: url("yeah1.jpg"); }
+.p2 { background-image: url("yeah2.jpg"); }
+.p3 { background-image: url("yeah3.jpg"); }
+.p4 { background-image: url("yeah4.jpg"); }
+.p5 { background-image: url("yeah5.jpg"); }
+.p6 { background-image: url("yeah6.jpg"); }
+
+button {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 25px;
+    background: white;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ff9ad5;
+}
+
+button:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+}
+.final-text {
+    position: fixed;
+    bottom: 80px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    font-size: 18px;
+    text-align: center;
+    z-index: 10;
+}
+</style>
+</head>
+
+<body>
+	
+
+<div class="page active">
+    <p class="portrait p1">
+   She might not be fond of Zaria's weak demeanor, but the queen had acknowledged her skills before. Perhaps besides me, only the queen knew how huge Zaria's absence was when it came to future political affairs.
+
+I swallowed the fear creeping through my throat. "I am aware of that. She was a significant factor in my sovereignty, and the only one who could fill her absence would be you, Your Majesty."
+
+"You dare compare my competence to hers?"
+
+She had been the most powerful vampire from the Dovarch clan, and it was certainly an insult to her pride to be compared to someone who had been labeled as a socialite.
+
+The air crackled from the palpable and overwhelming force exuding from her as I incurred her wrath, but my blood instantly surrounded me in defense before I could even will it myself.
+
+This was the first time it happened, yet I immediately understood the reason why.
+
+"That child..." she blurted out.
+
+"You felt it, didn't you, Your Majesty?"
+
+The heavy air displaced as the queen studied my blood that was gradually moving back into my body.
+
+"No, not mine, but Zaria's."
+
+Although it was her first and last time, Zaria manifested a charm that could rival yours that day, Your Majesty."
+
+She stayed silent for a few seconds, and I was unable to gauge her thoughts. It might sound presumptuous, but it was what I sincerely felt.
+
+"Zaria was truly powerful that time."
+
+"Then, it was indeed hers," she murmured with certainty.
+
+My eyes narrowed with her sudden change of demeanor. "Your Majesty, did you feel her power that time?"
+
+Her eyes met mine once again. "Any charmer can sense a powerful charm even from a distance, especially one that can transcend time."
+
+Memories of that day vividly flashed in my head. I could remember how Zaria's bloodline made space to a standstill, which she previously stated was beyond her capacity, and only the most powerful charmers could perform. But to think that she did another one that could manifest this time almost made me lose control again.
+
+"To charm her own blood to protect you from any harm despite her demise is indeed a rare and exceptional skill," the queen remarked. "It was almost considered a myth as no charm could linger once the user perished, yet that child cast a charm that went beyond her lifetime."
+
+Zaria said she wanted me to absorb her blood as a reminder that she existed in this world. I wanted it as her last wish, blissfully unaware that she had already charmed it using her last strength.
+
+You truly are a selfless older sister, Zaria.
+
+I willed the rage swirling in my chest to simmer down, or I might lose myself, and that would affect my plans.
+
+After regaining my composure, I looked straight at the queen. "With my ability and Zaria's protection, I have become much more powerful. Your Majesty, if you stand by my side, I will not only strengthen the royal house, but I will also elevate Vrharya to the very top."
+
+Her golden eyes dangerously glinted with both interest and desire.
+
+"What are you scheming, child?"
+
+"An absolute conquest," I replied. "Unlike Father who only wishes to preserve his strength through wars, I will completely raze the realms of Vrharya's enemies to the ground."
+"It's been a while," I whispered as I sat on Zaria's bed.
+
+Her room was left untouched after her death per my order. After negotiating with the queen, I went straight here to rest.
+
+I willed her blood to come out and it formed itself into crimson tendrils hovering in the air. Truthfully, I was still in disbelief after what happened earlier, and it was making it harder to accept her death even more.
+
+"Even without me, you will be fine... because you are meant to be a ruler." Her words were still clearly ringing in my ears.
+
+"This is unfair, Zaria."
+
+She told me I'd be a great queen, and perhaps, her blood was her last gift to me, but I don't think I could fulfill my promise. I could only be great if she was by my side. Without her, this damn kingdom meant nothing to me.
+
+"I apologize, Zaria. My reign will be nothing like what you have envisioned." Her blood started to return inside my body as I stood up.
+
+"For I shall only be a queen for retribution."
+The current political impasse created a visceral sense of foreboding across the kingdom of Vrharya. The staff inside the royal palace had become aware of the heightened tension between the king and I. To make things worse, the animosity between the royal and noble factions had also irreversibly escalated.
+
+Few nights had passed since I visited the queen's chamber. There seemed to be an unspoken agreement between us, but that wouldn't be enough to put me on the throne. To realize my grand plans, I needed a strong support from both the royal and noble houses.
+
+"Come in," I said, and my four retainers entered my designated office.
+
+We sat around the meeting table, and they started reporting the results of their observation.
+
+"The house of Kuzlav has been collecting weapons, Your Highness," said Irus. "Although I am still uncertain if it is for Vrharya's knights or their own."
+
+Every noble house had their own set of armed forces, but they could be accused of treason if they gathered soldiers beyond the allowable number of subordinates. It could be seen as a challenge against other noble clans as well as the royal house.
+
+Half of the military force was under the authority of the Kuzlav clan as Orel was the head of the defense ministry, so it wouldn't be unusual for them to stock up weapons, but given the current situation, they must either be allowed by the king who had the final authority for military affairs, or this was solely the decision of their house.
+
+"Where did they get the weapons?"
+
+"It may be supplied by the Dovarchs since they own the caves that produce iron ore, Your Highness," he replied.
+
+Hah. Those two houses again. Then they must be moving on their own since the Kamilia Dovarch hated the king. She wouldn't offer him any help as long as the queen was on the throne. But it would be a different story if mother would be out of the picture.
+
+"And the other nobles?"
+
+"The Seredka and Estrel clans are staying still, Your Highness," Sigrid reported.
+
+I already had Alexei Reval's support, and it would be up to him to convince his father, but I needed the remaining noble houses' support to ensure my coronation.
+
+From what they had shown for the past few months, those two clans would only stand behind rulers that were worthy in their eyes. From what I had learned, the only time that the five noble clans fully supported the royal house was during King Oswald's reign, the seventh ruler of Vrharya and father's great grandfather.
+
+Vrharya lost almost half of its territory due to the retaliation of the Magi during King Palev's rule, the sixth monarch, and King Oswald was able to reclaim the land. He even managed to conquer half of Urbeda and Tuzkan's territories and was only stopped when the three holy sanctums joined forces, fearing that Vrharya would grow too strong if they didn't put an end to their conquest immediately.
+
+If I wanted the Seredka and Estrel houses' support, I needed to make Vrharya a powerful nation in the eyes of the magi and the other vampiric kingdoms. Perhaps even the bullheaded Dovarch and Kuzlavs might see my worth as their ruler.
+
+The gears in my head started turning as I devised an effective way to gain their favors, but there were still a lot of factors needed to be considered.
+My gaze turned to Moria. "And the magi?"
+
+From her last report, the high sanctums started to move albeit quietly. Elder magi of the sanctums were seen traveling to the southern continent. The vampiric kingdoms speculated that there must be a main headquarters for the leaders to convene, but nobody had ever confirmed its location due to the magi's influence in the south.
+
+It seemed like their main sanctum was indeed located in one of the southern nations if the leaders were there.
+
+"They have started evacuating human villages that are bordering the three kingdoms, Your Highness," answered Moria. "They were spreading rumors about dangerous night creatures carrying infectious diseases, advising humans to human settlements."
+
+The humans living in the vampiric kingdoms were at least aware of our existence, but the rest of the northern continent only heard rumors about the undead, never knowing if they were true or not. Meanwhile, the mainland and southern continent were blissfully unaware, and only saw the north as a dangerous place because of wild beasts and harsh weather conditions.
+
+I almost laughed at their audacity and hypocrisy. The magi were the first to strike and now they were trying to convince the humans that we were the ones at fault.
+
+"How's the reaction of our people?" I asked.
+
+"The humans in the cities are aware of the rising tension across Vrharya," Kei replied. "They are worried about their safety, Your Highness."
+
+It was understandable that the humans living in Vrharya were scared. After all, they'd be the first casualty if the war broke out. We could use them as hostages and the magi could just sacrifice them.
+
+But there was a way for them to save themselves that would be also useful to my plans.
+
+"Kei, spread some rumors for me," I ordered. "Tell the humans that the magi are trying to save them by declaring a war against us. And if they feel unsafe, they can just leave Vrharya without any repercussions."
+
+The four shifted in their seats and looked at each other upon hearing my order but did not say anything in opposition.
+
+"I shall, Your Highness," Kei answered.
+
+They had been living comfortably in Vrharya, but the looming war would make them question their security in Vrharya. Some would definitely try to get out of the borders and live with human communities, but they would notice the difference between their quality of life.
+
+If these humans started hating on the magi, then that would destroy the latter's reputation in the north.
+
+"I will be visiting the Reval's fief tomorrow. Make preparations for that," I added before adjourning our meeting.
+
+Silence filled my chamber as my retainers stepped out. I wanted to take a bath as I had been too busy to take care of myself these past few days, but I hated upon seeing my reflection in the mirror.
+
+The thick red linings around my eyes had turned permanent after my second awakening. But what surprised me more was the appearance of two runes just below my eyes.
+
+Runes had appeared all over my face and arms during my second awakening, but they had long faded away. If these two started to resurface again, then it might have something to do with my power.
+
+Curious about their meaning and purpose, I visited Rurik in his tower.
+
+"Your Highness!" he greeted as he hastily ran down the stairs.
+Despite my unannounced visit, Rurik still managed to look presentable. His white tunic did not have any crease, and his silver hair was tied in a loose ponytail. He escorted me to his drawing chamber and offered some of his finest blood tea.
+
+"To what do I owe this visit, Your Highness?"
+
+My gaze found his, and I could tell that he was fixated on the runes on the upper part of my cheeks.
+
+"I want to know the meaning behind these runes," I said.
+
+Ancient runes were used by human ancestors to communicate with each other, and the first sentient undead used them as a reference to create his own writing system. Now, only a few could understand them since both magi and undead preferred the modern way of communication, but I thought an arcane mage and scholar like Rurik could be familiar with it.
+
+"Did they appear after your second awakening, Your Highness?"
+
+I nodded in return. "I just became aware of them today."
+
+He studied my face for a few seconds before letting out a gasp.
+
+"What is it?" I asked, but he ran to his library instead, and came back with a thick, dilapidated book on his hands.
+
+I watched him frantically flipping the pages, trying to find the symbols and words he was searching for, and froze upon stumbling on a page. He plopped on his seat and looked at me with both curiosity and terror.
+
+"H-how could this happen?" he murmured.
+
+"What is it, Rurik?"
+
+"Did Princess Zaria possess a bloodline power?"
+
+I froze for a moment. The only people who were aware of Zaria's charm besides me were my retainers, Olga, Alexei, and the queen. If he was inquiring about it, then it might be related to the appearance of the runes.
+
+"Does it matter?"
+
+His eyes widened in surprise. "Then, it must really be hers. But why did the princess hide her ability?" he whispered to himself.
+
+"Are the runes related to Zaria?"
+
+He gazed at me with a solemn expression. "They are the manifestation of unconditional sacrifice, Your Highness."
+
+"Expound," I ordered.
+
+"The rune on your left cheek means complete dominance. It has never appeared on any Sryzyean monarch besides the first king, Erik the Blood King."
+
+The first monarch I have read about him during my history lessons, and he was the one who built Vrharya after naming himself king Stryzya. He was also the strongest blood manipulator among the undead. Does that mean I awakened the strongest power among the Stryzyean bloodline, similar to the first king?
+
+"And on your right is the rune for absolute protection," he added. "But it was only seen on enlightened humans like the magi."
+
+I looked at him, confused. "What? Then why do I have it?"
+
+"They said humans often sacrifice themselves for their loved ones," he explained. "And only humans are capable of emotions such as love." He nervously glanced at me before continuing. "Those who were saved by such sacrifice would get enlightened, just like how vampires get awakened, and sometimes, they'd inherit this rune."
+
+I was not able to say anything after his revelation because I realized why he asked that question about Zaria. The queen implied the same thing when Zaria's blood protected me from the former's intimidation last time.
+   "Unconditional sacrifice..." I murmured.
+
+"Whether she was aware of it or not, it seemed like Princess Zaria harbored the same emotion during her last moments despite being an undead," Rurik remarked. "And in response to her sacrifice, you, Your Highness, manifested the incarnation of one of the most powerful undead to ever walk on these lands despite being raised as a human."
+</p>
+    <button onclick="nextPage()">Next Portrait →</button>
+</div>
+
+<div class="page">
+    <p class="portrait p2">
+My unfamiliar reflection stared back at me as I stood in front of the mirror. I could hardly remember my appearance while still living as a human, but this current life even more unusual.
+
+Rurik had already offered me explanation, but it was still hard to believe that the runes on my face were manifestations of Zaria's loyalty towards me and mine to her.
+
+I scoffed at my reflection while gently brushing the rune on my right cheek. "You must really want me to be my sister."
+
+"And even if it takes me several lifetimes, I wish we can be sisters again in one of our next lives. I want to be part of your life once again..."
+
+Her last words rang clear in my head, and it didn't take a lifetime for her wish to come true. Zaria had clearly become a part of me in a literal sense, with her blood assimilating into mine, and her charm protecting me beyond her death.
+
+"I will use your gifts accordingly," I murmured.
+
+After much deliberation, I decided to visit the royal library. There were still a lot of questions in my head, but Rurik couldn't answer everything all at once. As he was also getting busy with magic affairs, it would be much more efficient to search the answers to my concerns myself.
+
+My footsteps echoed through the dark and desolate hallway of the main keep leading to the royal library. Aside from few select scholars, only Zaria frequented this place, and it had become less visited after her demise. After all, most royal followers would rather hone their physical skills instead of wasting time in the library.
+
+The early smell of old paper immediately hit my nose as I stepped inside. I walked past the rows of ceiling-high shelves lining the dimly lit main hall and stopped in front of the locked chamber infused with natural magic. Beyond the door was a room where classified information and unpublished materials about the undead and humans were kept.
+
+Those of Stryzyean bloodline could access to the restricted chamber any time, but I wasn't able to visit it before as I was busy with a lot of things.
+
+With a drop of blood on the handle, the double doors creaked open. I could immediately feel the ominous air inside the chamber, as if it was a realm for dangerous and unfathomable information.
+
+There was only a single table in the middle and the room was much smaller than the main hall, but every single paper stored here was much more important than the books outside.
+
+I started scanning the books and documents about the first group of undead who developed self-awareness. Although some information were already known to most vampires, there were still details that could only be passed on to members of the royal family.
+
+I pulled out several books from the shelves and placed them on the table. Amongst them, I was most intrigued by the book titled *History of the Dark Age*, written by a human who got enlightened as a magus.
+
+From the brief description on the front page, a vampire stole this book from a traveling warlock, and had become a prized good as only ten copies had been printed since its production.
+
+Due to the fragile state of the books, I had to turn every page in a careful manner, slowly absorbing everything that was written. It took me a while to understand everything, and I realized how brutal the earliest days were.
+
+Undead creatures were branded as savages and spawn of the devils in the ancient times. They ravaged human settlements in search for flesh and blood, forcing the latter to engage in violent fights to protect themselves. The continuous bloodshed amongst villages gave rise to humans who surpassed the threshold of humanity, gaining enhanced strength and wisdom to counter the undead. They were called the
+    "Enlightened" and were later recognized officially as magi—humans who could use magic and divinity.
+
+The sudden growth of the magi, with each unit being referred as either witch or warlock depending on their sex, drove a large number of the undead to the extreme north. The war between the humans and undead went on for centuries, and due to an array of changes, including change of habitat, behavioral shift, and close interaction with humans, one undead gradually developed self-awareness.
+
+The magi called her evilkin, or the archenemy of mankind in an ancient language. He then named himself king the Savage as an epithet to what the magi described him as.
+
+"The first king of the undead is a political one, huh?" I murmured.
+
+They already had enough troubles with Kiv, but it quickly escalated into a great war when he sired several broods to continue the lineage of intelligent undead. In response, the magi launched relentless attacks to prevent the undead from establishing their own coalition that could threaten the safety of the world.
+
+Only three of Kiv's heirs survived and he named them after his mortal enemy, Erik the Great Sage, the magus who attained complete enlightenment, as if to mock the magi's leader and his followers.
+
+"Fi'ryk, Grigor, and Sagasus," I read and almost laughed at Kiv's audacity. "I didn't know the first king was this petty."
+
+The three heirs then established their own territories in the north, and officially named themselves Erik Stryzya, Gregor Morai, and Sagasus Lilith, announcing the foundation of the three vampiric kingdoms.
+
+There were already public information about the first monarch of Vrharya, Erik Stryzya, but what I wanted to know was the extent of his ability. He was hailed as the greatest blood manipulator amongst the Stryzyeans, and awakening the rune must have meant that I had something similar to him.
+
+Was it our ability? Our will? Our ruthlessness?
+
+I had yet to test the limit of my awakened bloodline ability, but if this rune was truly a manifestation of King Erik's power, then I had the leverage over our enemies, and I must use it to teach the magi, as well as the Lilith clan, an unsparing lesson.
+
+***
+
+"Your Highness, it is time for your visit to the Reval fief," announced Sigrid from the other side of the door.
+
+After spending my entire day in the library yesterday, I stayed in my chamber to prepare for my meeting with the Revals.
+
+The queen implied that she'd be watching my actions first before deciding to take my side, and to strengthen my support, I needed to confirm the Revals' support.
+
+After finishing my preparations, I stepped out of my chamber, and Sigrid escorted me to the courtyard.
+
+"Your Highness," greeted Kei who would accompany me to the Reval fief along with Sigrid. He was standing in front of my carriage pulled by Sheriff the grim, and it looked like they were still disgruntled with each other.
+
+"Let's go," I ordered.
+
+Besides Sheriff's absurd speed due to his enthusiasm, the Reval fief was also the closest noble house from the palace grounds, so it only took us about ten minutes to reach them. The gatekeepers immediately opened the main entrance, and we were escorted to the most exquisite drawing room of the Reval mansion.
+
+"Greetings, Your Highness," Alexei greeted as the door creaked open.
+Before meeting Alexei Reval, the head of the house, I wanted to talk to Alexei first, hence, his presence in the drawing room. It had been weeks since I last saw him, yet I could still see the fresh rage in his eyes.
+
+I sat right across him while Sigrid and Kei stood behind the couch.
+
+"Have you thought about my proposal?"
+
+His eyebrow subtly twitched before meeting my gaze. "Are you certain about that, Your Highness?"
+
+"I am," I replied.
+
+"But you're the rightful heir. You'll be the next sovereign. Your bloodline needs to continue."
+
+"It's Zaria's bloodline that has to live on," I retorted. "Her heir will be my heir."
+
+An uncomfortable silence fell between us. After Zaria's death, I had already decided that I would fulfill her last wish—to have a family. And perhaps... It was also one of the reasons why she wanted me to absorb her blood.
+
+To sire a youngling, vampires only needed their own blood and a suitable human host. Even without Zaria, Alexei and I could produce her heir since her blood was in my system.
+
+"Are you going to present the youngling as your own blood?"
+
+I nodded. "Yes. Otherwise, the nobles won't allow the youngling to be my heir."
+
+Siring an heir was not the most pressing matter during this time, but it would benefit me if Alexei and I were on the same boat.
+
+"Then, will you ever reveal her parentage?" he asked.
+
+"Once the youngling's ability manifested, I shall."
+
+Alexei did not say anything after that. He seemed to be deliberating my proposal as he would effectively be my betrothed in the eyes of the people. He'd be the future king consort and his position would be beneficial for the Reval clan, but unlike his father, his loyalty lies with Zaria, and not with the throne.
+
+A deep long sigh escaped his lips after a few seconds. "I will accept your proposal in one condition, Your Highness."
+
+I gave him a curious look upon hearing his agreement. "Tell me."
+
+"Swear that you will keep the youngling from death, just like how lady Zaria did to you."
+
+I could feel the growing presence of Kei and Sigrid behind me, and they were ready to attack Alexei as soon as I give a command. Not only that, demanding an oath from a royal blood considered an impudent act, but he was also insinuating that I might not honor it without my word of honor.
+
+If he were talking to either the king or queen, Alexei would have been beheaded before he could complete his sentence. On the contrary, I liked that he was audacious enough to impose his condition because that meant it was a serious matter to him.
+
+"I swear to my bloodline," I said. "This world rejected and sacrificed Zaria for my survival. From now on, I shall sacrifice the world if that is what it takes for her blood to live on."
+
+This time, I'd be the one declaring the war even if it meant living as a villain.
+
+***
+</p>
+    <button onclick="nextPage()">Next Portrait →</button>
+</div>
+
+<div class="page">
+    <p class="portrait p3">
+The tension between Alexei and I immediately dissipated as soon as he knelt before me. His once ragged eyes were now glinting with determined and hope.
+
+"I swear my allegiance to you, Your Royal Highness," he declared. "I, Alexei of House Revali shall be your loyal vassal until my demise."
+
+Although nobles would occasionally swear fealty, they had never knelt nor bowed down to the royal family as they were also part of the aristocracy. Only the middle and lower classes would do such acts as a testament to their loyalty, hence Alexei doing it came as a surprise. To lower his head in front of me meant he had already accepted his fate as my future betrothed and vassal.
+
+"If your head, Alexei," I ordered, to which he obliged. "As a consort candidate, this shall be the last time you bend your knee in the presence of my retainers."
+
+He heeded my word and gracefully stood up. "As you wish, Your Royal Highness."
+
+Now that Alexei and I were in agreement, I only needed Alastor's full support to get the queen on my side. The nobles who were once neutral would follow suit if I proved that I was a better sovereign than the king.
+
+"Escort me to Alastor," I said. "He must be waiting."
+
+He led the way to the main drawing room while my retainers followed behind. Fortunately, Sigrid and Kei had calmed down once Alexei pledged his fealty. Their unwavering loyalty was commendable, but sometimes, it could be a nuisance.
+
+"Father is waiting inside," Alexei said as he gestured to the door guarded by masked trackers.
+
+"Aren't you coming with me?"
+
+"I must prepare the host, Your Royal Highness," he replied. "It is crucial to find an appropriate human for the youngling, and I want to ensure that everything is at best quality."
+
+I stared at him for a moment. His attention had already shifted to the future of the youngling who had yet to be conceived, but I guess that was better than him getting revenge by himself as it could get in the way of my plans.
+
+"Alright. I'll leave that matter to you."
+
+He nodded in return. "As you command, Your Royal Highness."
+
+As if on cue, the door creaked open after Alexei walked away, and Alastor immediately ushered me in.
+
+Donned in velvet surcoat and black mantle, Alastor looked quite intimidating, a stark contrast from his usual relaxed demeanor. His gentle smile was nowhere to be found; his cerulean eyes gleamed with foreboding.
+
+"Your Royal Highness."
+
+I lightly nodded before sitting right across him. "It's been a while, Alastor."
+
+The last time I saw him was during the court meeting where I announced my desire to court the throne, and perhaps, that had changed his perception of me. After all, I would be destabilizing the royal house, and that could affect the entirety of Vrharya.
+
+"Certainly, you already know why I am here," I said.
+
+He regarded me with a cold gaze. "Is this necessary, Your Royal Highness? His Majesty will relinquish the throne once his bloodline ability completely vanished. You need not to seize it from him."
+
+"You have served the king for centuries, yet you seem unaware of his greed," I retorted. "Do you think my father would willingly give up the throne when he could still dominate everyone just with his strength alone?"
+    Alastor found himself tongue-tied. He must have known that the king would never yield the throne to me, especially now that the three kingdoms and the magi were on the brink of a bloody war. He was only afraid that such internal strife would cause further unrest throughout the kingdom, and it might weaken the power of the aristocracy.
+
+"As you have said, he is still strong enough to rule even without your bloodline's ability."
+
+"But not strong enough to overwhelm the kingdoms of Slovar and Remis," I countered. "And certainly not wise enough to outwit the magi."
+
+"Her Majesty is on his side for that reason."
+
+My lips curved upward as soon as I heard his remark. "Alastor, do you think the queen would choose a losing side?"
+
+Most of the nobles only supported the kingship of my father because they knew he had an exemplary queen who could mitigate his incompetence in state affairs and diplomacy. Remove her and he'd be seen as the fool that he was.
+
+His eyes studied me closely. "Have you gotten her on your side, Your Highness?"
+
+"A great ruler attracts remarkable peers and subordinates," I replied.
+
+There were a few seconds of silence between us before he let out a defeated sigh. "I can already see Her Majesty's wiles in you."
+
+"I shall consider that as a flattering remark."
+
+It was quite easy to convince Alastor after I included the queen in the conversation. Although the Stryzyas sit on the throne, their consorts wield power that could rival that of the sovereign if needed. Everyone knew that Queen Vinae was one of the most influential consorts in the history of Vrharya, and she was also the reason why the kingdom remained peaceful during Father's reign. Whoever gets her support would essentially be the next ruler of the land.
+
+"I know you are capable, Your Royal Highness, but I hope you are not driven by vengeance."
+
+"I understand your concern, Alastor, but political unrest is inevitable, now that everyone is targeting us," I said, ignoring his remark. "If you want the kingdom to survive, you must choose a competent ruler."
+
+He stared at me with curiosity, as if he were looking at someone unfamiliar. "It's quite strange. The charm ability of Her Majesty has never been passed to you, yet every word you utter seems laced with it."
+
+My eyebrows subtly twitched at his words. Zaria had always been the royal blood who was good with words even without her charm. I wondered if part of her ability started manifesting in me because of her blood, but I think I was just emulating her political acuity and eloquence.
+
+"That is expected," I replied. "After all, Zaria was my political advisor."
+
+His expression suddenly hardened. If Alexei knew about her power, Alastor might also be quite aware of it, too. The Revals had been producing royal advisors for several generations, and it wouldn't be surprising if they could extract highly classified information from the royal house.
+
+"She would have been a great asset to your reign," he commented.
+
+"Yet the king has never realized her worth."
+
+There was a hint of pitying rue in his eyes. It was only then that I realized he must have already seen the same expression I had when I heard the same words from Alexei who had been desperate to avenge his late betrothed.
+
+"If I were to offer my support, will you be able to lead Vrharya back to its glory?"
+"No," I said, earning a surprised look from him. "That won't be enough, Alastor. Vrharya shall stand at the very top once I take the throne."
+
+He fell silent after my declaration, his eyes gleaming with both interest and apprehension.
+
+"So, you have chosen the most difficult path," he murmured before bowing his head to me. "I have been a vassal of the royal family for three generations, yet you are the first to utter such grandiose aspiration since the first king, Eiryk."
+
+Realizing I had just gotten his support, I stood up from my seat. "You have made a wise choice, Alastor."
+
+He let out a resigned chuckle. "You have become quite a threat even without using your bloodline ability and intimidation, Your Royal Highness."
+
+I stopped short and glanced back at him. So, he was really testing me earlier, and at the same time, weighing his options. It would have been a huge loss for me if he decided to support the king.
+
+"I had to," I replied. "Only the strongest can initiate a conquest."
+
+"A conquest..."
+
+"They have swung the sword first," I remarked as I walked away, with my retainers marching behind me. "This is my retaliation."
+
+***
+</p>
+    <button onclick="nextPage()">Next Portrait →</button>
+</div>
+
+<div class="page">
+    <p class="portrait p4">
+       The night was already deep when I returned to my chamber. It had been a busy week of visiting fiefs and observing the political climate inside and outside of the kingdom.
+
+Now that I had gotten the support of the Revali clan, the current political impasse in the royal house might start to tilt in my favor. I knew that the queen was observing my schemes, and if she found me worthy, then she'd probably summon me in her chamber soon.
+
+However, the most crucial support I needed would be the Sereka and Estrei clans. The two houses had been neutral during my father's reign, and their endorsement would strengthen my claim to the throne.
+
+"We have returned, Your Highness."
+
+My thoughts dissolved into thin air upon hearing Kei's voice. "Come in," I ordered.
+
+We all gathered around the round table to confer about the tasks I had given them.
+
+"The upcoming world summit has been a constant discussion among nobles and subordinates, Your Royal Highness," Moria reported.
+
+The most anticipated gathering after the royal parley would be the world summit, and certainly, everyone's attention would be on Vrharya as we would be the representative for the undead race.
+
+"And the magi?" I asked.
+
+Moria's expression darkened. "They seemed to have noticed my scrying, so my vision has been vague, but I saw them moving around to prepare for the world summit."
+
+"The other races' representatives are also starting to leave their territories in preparation for their attendance in the summit, Your Royal Highness," Kei chimed in.
+
+"Are there any suspicious movements among them?"
+
+He shook his head. "None at the moment, Your Royal Highness, but they seemed to be wary of the heightened tension between the undead and the magi. The skinwalkers, mountain-dwellers, and even the ferocious waterfolks are avoiding vampyr territories."
+
+I lightly tapped the table with my fingers as thoughts occupied my mind. The representatives for the world summit were mostly the next-in-line leaders, and that meant I could hold sway in the now-divided royal house if I meticulously plan my actions.
+
+"The lower undead seem restless, too, Your Royal Highness," reported Irus who had gone outside Vrharya with my permission to monitor the movements of the undead throughout the northern and central continents.
+
+More than a year ago, they were hell-bent on hunting me down when both kingdoms of Remis and Slovar issued an order to eliminate me. Now they'd realize their dreadful mistake.
+
+"And the nobles?"
+
+"Lady Laci Serleka and Sir Dmitri Estrei are both requesting a meeting with you, Your Royal Highness," Sigrid replied.
+
+A faint smile crossed my lips. As expected from those two. They must have already known that the Revals had sworn their fealty to me, and they wanted to hear what I had offered to Alastor.
+
+"Alright. Schedule a separate meeting for them this week."
+
+Sigrid nodded. "Yes, Your Royal Highness."
+
+The king would probably be in disbelief once the news reached his ears. He had been trying to get those two houses in his side for centuries, yet they were adamant on staying neutral. If I could get their support, the king would have no choice but to step down.
+
+For the first time in a while, I felt... excited.
+Vrharya had been on the defensive since my arrival, and honestly, that was part of the reason why I had lost Zaria. If only we had a proper contingency plan during the royal parley and we didn't underestimate the animosity of the Remis and Slovar kingdoms, as well as the magi towards us, we could have efficiently countered their ambush.
+
+Now that I had lost the leash that bound me to my remaining humanity, I'd be initiating a war against my enemies. And I would make them regret starting an unstoppable bloodbath.
+
+***
+
+"Right here, Your Royal Highness," Kei said as he pointed at the map spread in front of me.
+
+After briefing me with their assigned task, we started preparing for the world summit. It would be held on the upcoming new moon at the middle realm, which apparently was located on the outskirt of Aienya, a country in the central continent.
+
+The central continent was mostly inhabited by humans; hence, it was the only neutral place where all the races could convene. However, humans were under the protection of the magi, and they would probably try to kill me again during the summit.
+
+I turned to Moria. "Where is the main headquarters of the magi?"
+
+Her gaze shifted back to the map. "Every mage has failed locating their main sanctum, but we are certain that it is in the southern continent."
+
+Although there were sanctums located in the northern continent to oversee the movements of the three vampyr kingdoms, the magi must have had a primary base away from their adversaries. The southern continent was indeed the perfect place for them to hide and keep an eye on everything.
+
+"They have been keeping quiet since the royal parley, aren't they?" I asked.
+
+"Yes, Your Royal Highness, but I'm afraid they are preparing for something big," Moria replied.
+
+It was already unusual that the magi stayed quiet after the annihilation of their ambush group. Perhaps the royal parley was only the start, and they were probably planning for a similar scheme during the world summit. After all, they would be against a vampire who had a second awakening.
+
+My eyes swept back and forth across the map. The southern continent... I murmured.
+
+"May I dare ask what you are thinking about, Your Royal Highness?" Kei queried.
+
+The four looked at me with both curiosity and concern. It was only then that I realized I was smiling as I relished the thought of confronting the magi.
+
+"Irus," I called, to which he promptly heeded. "Gather some lower undead who want to serve under me."
+
+"Yes, Your Royal Highness."
+
+They all watched me with strange fascination, as if they couldn't understand what I was planning to do.
+
+"Now, if only the queen—"
+
+As if on cue, our conversation was stopped short by a knock on the door.
+
+"Your Royal Highness, it is I, Vanda," the voice announced. "Her Majesty is requesting for your presence in her chamber."
+
+I almost couldn't hide my excitement. I had already expected her to call for me, but I didn't think it would be today.
+"Prepare for a short travel," I ordered before standing up.
+
+"To where, Your Royal Highness?" asked Sigrid.
+
+I gazed at them with an amused grin. "To the south."
+
+Before they could react, I stepped out of my chamber, and followed Vanda to see the queen.
+
+Blood for blood. In a few days, the south would witness what a blood-soaked land looked like.
+"Prepare for a short travel," I ordered before standing up.
+
+"To where, Your Royal Highness?" asked Sigrid.
+
+I gazed at them with an amused grin. "To the south."
+
+Before they could react, I stepped out of my chamber, and followed Vanda to see the queen.
+
+Blood for blood. In a few days, the south would witness what a blood-soaked land looked like.
+    </p>
+    <button onclick="nextPage()">Next Portrait →</button>
+</div>
+
+<div class="page">
+    <p class="portrait p5">
+      Vanda's dress billowed as we quietly walked through the dimly lit corridor. This was the third time that we had met, but I was still wary of her presence.
+
+For some reason, she reminded me of Vva despite their contrasting demeanors. Vanda looked elegant and self-effacing while Vva was unsparing and bloodthirsty, yet both gave off terrifying aura that would instinctively make you conscious of your own safety.
+
+"Is the king aware of this summon?" I asked amidst the silence.
+
+"Perhaps, Your Royal Highness," Vanda replied as she continued walking. "That crone excels in prying."
+
+I was momentarily in disbelief since I thought she was referring to the king himself and she seemed to realize it, too.
+
+"I was talking about Rosia," she clarified.
+
+The rivalry between them must have been intense since she was blatantly insulting Rosia in front of me. I guess that was inevitable as they were the top retainers of the sovereigns of the land.
+
+Now I wondered how Rosia, Baldric, and Vva would perceive me once I gained the support of the queen. Rosia and Baldric resided with the king. I was a youngling, but their loyalty would ultimately lie with the king. It would be bad even for me if those three decided to move.
+
+The air suddenly felt colder as we arrived at the end of the hallway. I could barely make out the synders guarding the door because they were standing still. They opened each side of the door as soon as Vanda announced our presence.
+
+"Your Majesty, Her Royal Highness is here."
+
+The queen was already sitting in her receiving quarter when I stepped inside the chamber. She was dressed in a simple velvet nightgown, her long locks of blonde hair cascading down her shoulders. She gazed at me curiously as I stood right across her.
+
+"Greetings, Your Majesty," I said as I lightly bowed to her before sitting down.
+
+The two empty glass goblets and an array of fancy bottles on the table immediately caught my attention. I was aware that the queen liked drinking blood despite not needing them for nourishment, but I was still surprised to see the amount of bottles she had in possession.
+
+Vanda took one of the bottles and poured its content on the empty goblet in front of the queen.
+
+"Would you like some?" the queen asked as she gracefully sipped from her glass.
+
+I stared at the bottles of blood, and it was easy to tell that they were of highest quality. Only people who were genuinely happy could produce such unadulterated blood and I wondered if it meant there were really a lot of mortals who felt content in this kingdom.
+
+Curious, I nodded, and Vanda promptly poured my goblet with the remaining blood in the opened bottle.
+
+A mixture of metallic and sweet scent pervaded my nose, and I instantly succumbed to its aroma. My skin tingled as I drank the blood she offered. For a moment, I felt drunk. It was one of the most pleasant flavors I had ever tasted.
+
+A subtle smile appeared on the queen's lips as she watched me savor her treasured delicacy.
+
+She gently swirled her glass before cocking her head in amusement.
+
+"Sweet, isn't it?"
+
+I paused for a moment. The queen was never the type to say anything without any significance since her words hold power. This wasn't just small talk, and she was probably implying something related to my schemes.
+"Alastor declared his fealty to you," she said as if she didn't need any confirmation from me anymore.
+
+"Is that enough to gain your support?"
+
+Her golden, tantalizing eyes met mine and for a moment, she felt like a predator waiting for the right moment to pounce on her prey.
+
+My blood no, Zaria's blood sensed that I was perceiving a threat maybe and it immediately materialized into a protective cloak hovering around my shoulders.
+
+This was the second time that it happened in the presence of the queen, and that alone was a testament of how huge a threat she would be if she were to become my enemy.
+
+"Calm down, child," she said, her charm fully activated, and a hint of warning in her tone.
+
+The blood gradually retreated inside my body, but I remained alert. She put her glass down and picked an unopened bottle of high-quality blood.
+
+"The city of Arksa produces the purest blood in the entirety of Vrharya," she remarked while relishing the thought of drinking the bottle's content.
+
+I see. Now I know why I reacted that way. It was the first time I had seen her excited and I regarded that unfamiliar demeanor from her as a threat.
+
+The queen would always prioritize the royal house, but drinking seemed to be as important. The city of Arksa was under the governance of the Revali house and getting them on my side had become a significant factor on her decision as they could produce great blood delicacies.
+
+I didn't know her undisclosed selfish desires could help me get her support much easier.
+
+"I shall give you the highest-grade blood as a gift, Your Majesty," I said, much to her amusement.
+
+"I laud your wits," she remarked. "But it would take more than that to convince the Estrei and Sereka houses to take your side."
+
+Just as I had expected. She already knew that I was making a move on the neutral houses.
+
+I picked up my glass again and took a sip. "Oh, worry not, Your Majesty. I was informed that they were already requesting an audience from me before I went here."
+
+For the first time, her eyes glinted like the morning rays of the sun, and a smile escaped her lips something that I hadn't seen since I stepped foot in this land.
+
+"Your political acumen is well suited for the throne," she remarked without a trace of irony.
+
+My eyes almost widened as I heard her words. Finally, Queen Vinae had found me worthy for her support.
+
+"It's all because of Zaria," I replied.
+
+If it weren't for her lessons and guidance, I would have been treated as a fool by the aristocrats and court officers behind their backs just like the king.
+
+"I thought that child's death was such a waste as she could be a good courtier and advisor, but your insight might already be comparable to her."
+
+Getting a compliment from the queen was nice, but it felt more thrilling to know that she held Zaria in high regard.
+
+"But still need a capable advisor," I said. "And who else is more capable of such crucial position apart from Her Majesty?"
+"You need not to sing me praises. I am already aware of your grand scheme," she replied.
+
+A faint smile crossed my lips, and that moment, I knew I could finally loosen up in front of her.
+
+"I see. As expected from Your Majesty. You really are the true sovereign."
+
+King Zemus might be the one sitting on the throne, but the person behind it was Queen Vinae. Losing him wouldn't affect the kingdom that much as I had already inherited the bloodline's ability, but losing the queen would be a different story since she was the nexus of all political networks.
+
+I also knew that she had dedicated her life as the king's consort to build the power of the royal house since she was aware that house Dovarch and Kamilia in particular would be the next ruler had they proven that the king was unfit for the throne.
+
+She sipped the remaining blood from her glass before looking at me in amusement. "And I shall not be your burden to bear."
+
+It felt like a huge thorn was pulled from my chest upon hearing her remark. She had trusted me to sit on the throne that she had been managing for so long, and I gained a huge ally for my future military and political campaign.
+
+"Then perhaps I could share with you my plans for the upcoming world summit," I said.
+
+Despite her impassive face, I could tell that her eyes were brimming with anticipation. "Blood for blood, isn't it?"
+
+I almost let out a laugh after realizing that she had already foreseen my next move. Truly, the queen and I were fit to be political partners.
+
+"They have incurred the wrath of the devil. I shall blight the land they claim as holy."
+
+Then she raised a hand," she replied as she gave me a charming yet sinister smile.
+
+Later that night, a huge number of undead in the northern continent flocked around the borders of Vrharya, while the magi remained blissfully unaware in their seemingly peaceful land.
+    </p>
+    <button onclick="nextPage()">Final Portrait →</button>
+</div>
+
+<div class="page">
+    <p class="portrait p6">
+        baliw si mico nag tinanga nasad baliw si mico nag tinanga nasad baliw si mico nag tinanga nasad
+        baliw si mico nag tinanga nasad baliw si mico nag tinanga nasad baliw si mico nag tinanga nasad
+        baliw si mico nag tinanga nasad baliw si mico nag tinanga nasad baliw si mico nag tinanga nasad
+    </p>
+
+    <div class="final-text">
+        Plot twist: every portrait was still about you.
+    </div>
+</div>
+
+<script>
+let currentPage = 0;
+const pages = document.querySelectorAll(".page");
+const prevBtn = document.getElementById("prevBtn");
+const nextBtn = document.getElementById("nextBtn");
+
+function showPage(newIndex, direction) {
+    if (newIndex < 0 || newIndex >= pages.length) return;
+
+    pages[currentPage].classList.remove("active");
+    pages[currentPage].classList.toggle("prev-exit", direction === "next");
+
+    currentPage = newIndex;
+
+    pages[currentPage].classList.remove("prev-exit");
+    pages[currentPage].classList.add("active");
+
+    updateButtons();
+}
+
+function nextPage() {
+    showPage(currentPage + 1, "next");
+}
+
+function prevPage() {
+    showPage(currentPage - 1, "prev");
+}
+
+function updateButtons() {
+    prevBtn.disabled = currentPage === 0;
+
+    if (currentPage === pages.length - 1) {
+        nextBtn.disabled = true;
+        nextBtn.textContent = "End";
+    } else if (currentPage === pages.length - 2) {
+        nextBtn.disabled = false;
+        nextBtn.textContent = "Final Portrait →";
+    } else {
+        nextBtn.disabled = false;
+        nextBtn.textContent = "Next Portrait →";
+    }
+}
+
+updateButtons();
+</script>
+
+</body>
+</html>
